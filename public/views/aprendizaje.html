@@ -1,0 +1,192 @@
+<div class="container py-4">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="fw-bold text-primary"><i class="bi bi-journal-bookmark-fill me-2"></i>Mi Aprendizaje</h2>
+            <p class="text-muted mb-0">Gestiona y continúa el desarrollo de tus cursos y capacitaciones asignadas o externas.</p>
+        </div>
+    </div>
+
+    <!-- Métrica y Accesos Rápidos -->
+    <div class="row g-3 mb-4">
+        <!-- Tarjeta Interactiva: Rutas Inscriptas -->
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm p-3 h-100 bg-white clickable-card" 
+                 onclick="irARutaAcademicaDeMiCarrera()" 
+                 style="cursor: pointer; transition: transform 0.2s;" 
+                 onmouseover="this.style.transform='scale(1.02)'" 
+                 onmouseout="this.style.transform='scale(1)'"
+                 title="Haz clic para ir a tu Ruta Académica oficial">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="text-muted small d-block">Rutas Inscriptas</span>
+                        <h3 id="contadorRutasInscriptas" class="fw-bold text-primary mb-0">1</h3>
+                    </div>
+                    <div class="bg-primary bg-opacity-10 text-primary rounded p-3">
+                        <i class="bi bi-layers-fill fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm p-3 h-100 bg-white">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="text-muted small d-block">En Progreso</span>
+                        <h3 id="contadorEnProgreso" class="fw-bold text-warning mb-0">1</h3>
+                    </div>
+                    <div class="bg-warning bg-opacity-10 text-warning rounded p-3">
+                        <i class="bi bi-arrow-repeat fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta Interactiva: Completados -> Redirige a la sección de completados en el perfil -->
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm p-3 h-100 bg-white clickable-card" 
+                 onclick="irAPerfilSeccion('completados')" 
+                 style="cursor: pointer; transition: transform 0.2s;" 
+                 onmouseover="this.style.transform='scale(1.02)'" 
+                 onmouseout="this.style.transform='scale(1)'"
+                 title="Haz clic para ver tus cursos completados">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="text-muted small d-block">Completados</span>
+                        <h3 id="contadorCompletados" class="fw-bold text-success mb-0">0</h3>
+                    </div>
+                    <div class="bg-success bg-opacity-10 text-success rounded p-3">
+                        <i class="bi bi-check-circle-fill fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta Interactiva: Insignias -> Redirige a la sección de insignias en el perfil -->
+        <div class="col-md-3">
+            <div class="card border-0 shadow-sm p-3 h-100 bg-white clickable-card" 
+                 onclick="irAPerfilSeccion('insignias')" 
+                 style="cursor: pointer; transition: transform 0.2s;" 
+                 onmouseover="this.style.transform='scale(1.02)'" 
+                 onmouseout="this.style.transform='scale(1)'"
+                 title="Haz clic para ver tus insignias y certificaciones">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="text-muted small d-block">Insignias / Certif.</span>
+                        <h3 class="fw-bold text-info mb-0">1</h3>
+                    </div>
+                    <div class="bg-info bg-opacity-10 text-info rounded p-3">
+                        <i class="bi bi-award-fill fs-3"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: Cursos Externos y Solicitudes (Con botón integrado) -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-4 bg-white rounded-3 border-start border-4 border-info">
+                <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <h4 class="fw-bold text-dark m-0"><i class="bi bi-award text-info me-2"></i>Cursos Externos y Solicitudes</h4>
+                    <div class="d-flex align-items-center gap-2">
+                        <span class="badge bg-info text-dark px-3 py-1 fw-semibold">Sujeto a Validación Administrativa</span>
+                        <button class="btn btn-sm btn-primary fw-semibold shadow-sm" onclick="abrirModalCursoExterno()">
+                            <i class="bi bi-plus-circle me-1"></i> Registrar Curso Externo
+                        </button>
+                    </div>
+                </div>
+                <div id="contenedorSolicitudesExternas" class="row g-3">
+                    <!-- Se inyecta dinámicamente mediante JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: Cursos En Progreso -->
+    <div class="row mb-4" id="seccionEnProgreso">
+        <div class="col-12">
+            <div class="card border-0 shadow-sm p-4 bg-white rounded-3 border-start border-4 border-warning">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4 class="fw-bold text-dark m-0"><i class="bi bi-arrow-repeat text-warning me-2"></i>Cursos En Progreso</h4>
+                    <span class="badge bg-warning text-dark px-3 py-1 fw-semibold">Activo actualmente</span>
+                </div>
+                <div id="contenedorCursosEnProgreso" class="row g-3">
+                    <!-- Se inyecta dinámicamente mediante JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barra de Filtros y Búsqueda -->
+    <div class="card border-0 shadow-sm mb-4 p-3 bg-white">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <span class="input-group-text bg-light border-end-0"><i class="bi bi-search text-muted"></i></span>
+                    <input type="text" id="inputBuscarCurso" class="form-control bg-light border-start-0" placeholder="Buscar curso o recurso...">
+                </div>
+            </div>
+            <div class="col-md-3">
+                <select id="filtroCarrera" class="form-select bg-light" onchange="cargarAsignaciones()">
+                    <option value="">Todas las carreras</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <select id="filtroTipo" class="form-select bg-light" onchange="filtrarCursosLocalmente()">
+                    <option value="">Todos los tipos</option>
+                    <option value="Curso">Cursos</option>
+                    <option value="Capacitacion">Capacitaciones</option>
+                    <option value="Certificacion">Certificaciones</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenedor dinámico de asignaciones -->
+    <div id="gridAsignaciones" class="row g-4">
+        <!-- Se inyecta dinámicamente mediante JS -->
+    </div>
+</div>
+
+<!-- MODAL: Registrar Curso Externo -->
+<div class="modal fade" id="modalCursoExterno" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title fw-bold"><i class="bi bi-journal-plus me-2"></i>Solicitar Aprobación de Curso Externo</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="formCursoExterno" onsubmit="enviarSolicitudExterna(event)">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold small">Nombre del Curso <span class="text-danger">*</span></label>
+                        <input type="text" id="extNombreCurso" class="form-control" required placeholder="Ej. Machine Learning Specialization">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold small">Proveedor / Plataforma <span class="text-danger">*</span></label>
+                        <input type="text" id="extProveedor" class="form-control" required placeholder="Ej. Coursera, Udemy, EdX">
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold small">Horas Estimadas</label>
+                            <input type="number" id="extHoras" class="form-control" min="1" value="10">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold small">Enlace del Curso / Certificado</label>
+                            <input type="url" id="extUrl" class="form-control" placeholder="https://...">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold small">Justificación Académica <span class="text-danger">*</span></label>
+                        <textarea id="extJustificacion" class="form-control" rows="3" required placeholder="Explica cómo este curso aporta a tu formación profesional..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-primary btn-sm px-4 fw-bold">Enviar Solicitud</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

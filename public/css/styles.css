@@ -1,0 +1,110 @@
+body { 
+  background-color: #f8f9fa; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+/* Login Layout */
+.login-container { 
+  min-height: 100vh; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+
+.login-card { 
+  border: none; 
+  border-radius: 16px; 
+  overflow: hidden; 
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+}
+
+.login-bg { 
+  background: linear-gradient(135deg, #0d6efd 0%, #0a3663 100%); 
+  color: white; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  padding: 3rem; 
+}
+
+/* Dashboard & Hero Style */
+.hero-section { 
+  background: white; 
+  border-radius: 16px; 
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+  overflow: hidden; 
+  border: 1px solid rgba(0,0,0,0.05); 
+}
+
+.kpi-card { 
+  border: none; 
+  border-radius: 12px; 
+  transition: transform 0.2s; 
+}
+
+.kpi-card:hover { 
+  transform: translateY(-3px); 
+}
+
+.kpi-number { 
+  font-size: 2rem; 
+  font-weight: 700; 
+  color: #0d6efd; 
+}
+
+.course-card { 
+  border: none; 
+  border-radius: 12px; 
+  overflow: hidden; 
+}
+
+.badge-provider { 
+  font-size: 0.75rem; 
+  font-weight: 600; 
+  text-transform: uppercase; 
+}
+
+/* Dropdown Personalizado estilo Netacad */
+.profile-dropdown { 
+  min-width: 260px; 
+  border-radius: 12px; 
+  border: none; 
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15); 
+  padding: 8px; 
+}
+
+.profile-dropdown .dropdown-item { 
+  border-radius: 8px; 
+  padding: 8px 12px; 
+  font-size: 0.9rem; 
+  font-weight: 500; 
+  color: #333; 
+}
+
+.profile-dropdown .dropdown-item:hover { 
+  background-color: #f1f3f5; 
+  color: #0d6efd; 
+}
+
+.profile-dropdown .dropdown-item i { 
+  width: 22px; 
+  color: #6c757d; 
+}
+
+.profile-dropdown .dropdown-item:hover i { 
+  color: #0d6efd; 
+}
+
+.course-card .card-footer-custom {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (min-width: 576px) {
+  .course-card .card-footer-custom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

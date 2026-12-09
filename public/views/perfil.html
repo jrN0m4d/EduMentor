@@ -1,0 +1,94 @@
+<div class="container py-4">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="fw-bold text-primary" id="tituloVistaPerfil"><i class="bi bi-person-badge me-2"></i>Mi Perfil e Insignias</h2>
+            <p class="text-muted" id="subtituloVistaPerfil">Información institucional y progreso del estudiante en EduMentor - CRUSAM.</p>
+        </div>
+    </div>
+
+    <!-- Tarjeta Principal del Perfil -->
+    <div class="card shadow-sm border-0 mb-4 p-4 bg-white">
+        <div class="row align-items-center">
+            <div class="col-md-3 text-center mb-3 mb-md-0">
+                <div class="bg-light rounded-circle p-4 d-inline-flex align-items-center justify-content-center shadow-inner" style="width: 120px; height: 120px;">
+                    <i class="bi bi-mortarboard-fill text-primary display-4"></i>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <h3 id="perfil-nombre" class="fw-bold mb-1">Cargando usuario...</h3>
+                <p id="perfil-email" class="text-muted mb-2"><i class="bi bi-envelope me-2"></i>cargando...</p>
+                <p class="mb-2"><i class="bi bi-building me-2"></i>Unidad Académica: <strong>Centro Regional Universitario de San Miguelito (CRUSAM)</strong></p>
+                <p id="perfil-carrera" class="mb-2"><i class="bi bi-journal-code me-2"></i>Carrera: <strong>Cargando...</strong></p>
+                <p id="perfil-grupo" class="mb-3"><i class="bi bi-people me-2"></i>Grupo: <strong>Cargando...</strong></p>
+                
+                <!-- Bloque de Verificación y Botón de Acción -->
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                    <div class="alert alert-success d-inline-flex align-items-center py-2 px-3 mb-0 border-0" role="alert">
+                        <i class="bi bi-shield-check-fill me-2 fs-5"></i>
+                        <div><strong>Cuenta Verificada UP</strong> — Acceso autorizado a proveedores oficiales (Google, Cisco, IBM, AWS).</div>
+                    </div>
+
+                    <!-- Botón de Acción Dinámico según Rol -->
+                    <button class="btn btn-primary fw-semibold px-3 py-2 shadow-sm rounded-3 d-inline-flex align-items-center gap-2" onclick="irASeccionPrincipalUsuario()">
+                        <i class="bi bi-play-fill fs-5"></i> <span id="btnIrAprendizajeTexto">Ir a Mi Aprendizaje</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Encabezado de Sección Adaptable (Insignias o Grupos Asignados) -->
+    <div class="row mb-3" id="seccionInsignias">
+        <div class="col-12">
+            <h4 class="fw-bold" id="tituloSeccionSecundaria">
+                <i class="bi bi-award-fill me-2 text-warning"></i>Insignias y Certificaciones Obtenidas
+            </h4>
+        </div>
+    </div>
+
+    <!-- Contenedor Dinámico Secundario -->
+    <div id="contenedorSecundarioPerfil" class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="card h-100 shadow-sm border-0 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="bg-primary text-white rounded p-3 me-3">
+                        <i class="bi bi-shield-lock fs-3"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-1">Iniciación Tecnológica</h5>
+                        <p class="text-muted small mb-0">Otorgado al completar el registro y vinculación institucional.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card h-100 shadow-sm border-0 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="bg-success text-white rounded p-3 me-3">
+                        <i class="bi bi-cloud-arrow-up fs-3"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-1">Cloud Explorer</h5>
+                        <p class="text-muted small mb-0">Habilitado para módulos de infraestructura en la nube.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección: Cursos completados o por Validar -->
+    <div class="row mb-3" id="seccionCompletados">
+        <div class="col-12">
+            <h4 class="fw-bold"><i class="bi bi-patch-check-fill me-2 text-success"></i>Cursos completados o por Validar</h4>
+            <p class="text-muted small">Cursos finalizados con certificado adjunto y verificado o pendientes de validación por grupo.</p>
+        </div>
+    </div>
+
+    <div id="contenedorPerfilCompletados" class="row g-3">
+        <!-- Se inyecta puramente de forma dinámica desde renderizarCursosCompletadosPerfil() -->
+        <div class="col-12 text-center text-muted py-3">
+            <i class="bi bi-inbox fs-2 d-block mb-1"></i>
+            <span>Aún no has registrado cursos completados.</span>
+        </div>
+    </div>
+</div>

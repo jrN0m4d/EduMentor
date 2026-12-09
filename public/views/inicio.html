@@ -1,0 +1,120 @@
+<div class="hero-section p-4 p-md-5 mb-4 bg-white">
+  <div class="row align-items-center">
+    <div class="col-lg-7 mb-4 mb-lg-0">
+      <span class="badge bg-warning text-dark px-3 py-1 rounded-pill fw-bold mb-3">
+        <i class="fa-solid fa-fire me-1"></i> Formación Tecnológica CRUSAM
+      </span>
+      <h1 class="fw-bold display-6 text-dark mb-3">Desarrolla tus habilidades.<br><span class="text-primary">Construye tu futuro.</span></h1>
+      <p class="text-secondary lead fs-6 mb-4">
+        Cursos en línea alineados a las certificaciones oficiales de Google, Cisco Netacad, IBM y AWS. Potencia tu perfil profesional en el Centro Regional Universitario de San Miguelito.
+      </p>
+      <div>
+        <button class="btn btn-primary px-4 py-2.5 fw-semibold" onclick="cargarVista('aprendizaje')">
+          <i class="fa-solid fa-play me-2"></i> Continúa Aprendiendo
+        </button>
+      </div>
+    </div>
+    <div class="col-lg-5 text-center">
+      <div class="p-3 bg-light rounded-4 border">
+        <i class="fa-solid fa-laptop-code fa-4x text-primary mb-3"></i>
+        <h5 class="fw-bold text-dark">Portal Académico Activo</h5>
+        <p class="small text-muted mb-0">Sincronizado con el plan de estudios e infraestructura de nube oficial.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Banner: Próximos a vencer -->
+<div class="card border-0 shadow-sm mb-4 rounded-3 bg-white">
+  <div class="card-body p-3 p-md-4">
+    <div class="d-flex align-items-center justify-content-between mb-2">
+      <h6 class="fw-bold m-0 text-dark">
+        <i class="fa-solid fa-clock text-warning me-2"></i>Próximos a vencer
+      </h6>
+      <span class="badge bg-light text-primary border px-2 py-1 small fw-semibold" style="cursor: pointer;" onclick="cargarVista('aprendizaje')">
+        Ver entregas <i class="fa-solid fa-arrow-right ms-1"></i>
+      </span>
+    </div>
+    <div id="contenedorProximosVencer">
+      <div class="text-muted small py-1">
+        <i class="fa-regular fa-circle-check text-success me-1"></i> No tienes entregas o asignaciones pendientes para los próximos 7 días.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECCIÓN: Rutas Académicas CRUSAM -->
+<div class="card border-0 shadow-sm p-4 mb-4 bg-white rounded-3">
+  <div class="text-center mb-4">
+    <h4 class="fw-bold text-dark mb-1"><i class="fa-solid fa-route text-primary me-2"></i>Rutas Académicas CRUSAM</h4>
+    <p class="text-muted small m-0">Selecciona tu carrera para explorar las capacitaciones y certificaciones correspondientes a tu especialidad.</p>
+  </div>
+
+  <div class="row g-3">
+    <!-- Ruta 1: TIE -->
+    <div class="col-md-4">
+      <div class="p-3 rounded-3 border bg-light h-100 d-flex flex-column justify-content-between hover-shadow transition" style="cursor: pointer;" onclick="cargarVista('tie')">
+        <div>
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <div class="p-2 bg-primary bg-opacity-10 text-primary rounded-3">
+              <i class="fa-solid fa-chalkboard-user fa-2x"></i>
+            </div>
+            <div>
+              <span class="badge bg-primary mb-1">TIE</span>
+              <h6 class="fw-bold text-dark m-0">Informática Educativa</h6>
+            </div>
+          </div>
+          <p class="small text-muted mb-0">Herramientas digitales pedagógicas, entornos virtuales de aprendizaje y lógica de programación aplicada.</p>
+        </div>
+        <div class="mt-3 pt-2 border-top text-primary small fw-semibold d-flex align-items-center justify-content-between">
+          <span>Explorar Ruta</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ruta 2: LIGEE -->
+    <div class="col-md-4">
+      <div class="p-3 rounded-3 border bg-light h-100 d-flex flex-column justify-content-between hover-shadow transition" style="cursor: pointer;" onclick="cargarVista('ligee')">
+        <div>
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <div class="p-2 bg-success bg-opacity-10 text-success rounded-3">
+              <i class="fa-solid fa-chart-line fa-2x"></i>
+            </div>
+            <div>
+              <span class="badge bg-success mb-1">LIGEE</span>
+              <h6 class="fw-bold text-dark m-0">Gestión Educ. y Empresarial</h6>
+            </div>
+          </div>
+          <p class="small text-muted mb-0">Sistemas de información gerencial, toma de decisiones con ciencia de datos y productividad organizacional.</p>
+        </div>
+        <div class="mt-3 pt-2 border-top text-success small fw-semibold d-flex align-items-center justify-content-between">
+          <span>Explorar Ruta</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ruta 3: LCTI -->
+    <div class="col-md-4">
+      <div class="p-3 rounded-3 border bg-light h-100 d-flex flex-column justify-content-between hover-shadow transition" style="cursor: pointer;" onclick="cargarVista('lcti')">
+        <div>
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <div class="p-2 bg-danger bg-opacity-10 text-danger rounded-3">
+              <i class="fa-solid fa-shield-halved fa-2x"></i>
+            </div>
+            <div>
+              <span class="badge bg-danger mb-1">LCTI</span>
+              <h6 class="fw-bold text-dark m-0">Ciberseguridad de las TI</h6>
+            </div>
+          </div>
+          <p class="small text-muted mb-0">Seguridad defensiva en redes, arquitectura de nube, hacking ético y gestión de incidentes tecnológicos.</p>
+        </div>
+        <div class="mt-3 pt-2 border-top text-danger small fw-semibold d-flex align-items-center justify-content-between">
+          <span>Explorar Ruta</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

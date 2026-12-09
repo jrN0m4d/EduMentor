@@ -1,0 +1,169 @@
+<button class="btn btn-outline-secondary btn-sm mb-3 fw-semibold" onclick="cargarVista('inicio')">
+  <i class="fa-solid fa-arrow-left me-1"></i> Volver a Inicio
+</button>
+
+<div class="card border-0 shadow-sm p-4 p-md-5 mb-4 bg-white rounded-3">
+  <div class="row align-items-center">
+    <div class="col-lg-7">
+      <span class="badge bg-danger text-white px-3 py-1 rounded-pill fw-bold mb-3">LCTI - CRUSAM</span>
+      <h1 class="fw-bold display-5 text-dark mb-3">Ciberseguridad</h1>
+      <p class="text-secondary lead fs-6 mb-4">
+        En un mundo hiperconectado, proteger las redes, sistemas y datos contra ciberamenazas es una prioridad estratégica. Esta ruta abarca las competencias esenciales para defender infraestructuras críticas.
+      </p>
+    </div>
+    <div class="col-lg-5 text-center">
+      <div class="p-4 bg-dark text-white rounded-4 shadow-sm">
+        <i class="fa-solid fa-user-shield fa-5x text-danger mb-3"></i>
+        <h5 class="fw-bold">Ruta de Formación Defensiva</h5>
+        <p class="small text-muted m-0">Sincronizado con Cisco Netacad, IBM Skills y AWS Academy.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="d-flex flex-wrap gap-4 mt-4 pt-3 border-top text-muted small fw-bold">
+    <a href="javascript:void(0)" onclick="hacerScrollA('areasDeTrabajo')" class="text-decoration-none text-dark"><i class="fa-solid fa-layer-group me-1 text-danger"></i> Áreas de Trabajo</a>
+    <a href="javascript:void(0)" onclick="hacerScrollA('oportunidadesLaborales')" class="text-decoration-none text-dark"><i class="fa-solid fa-briefcase me-1 text-danger"></i> Oportunidades Laborales</a>
+  </div>
+</div>
+
+<div class="mb-5">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="fw-bold text-dark m-0"><i class="fa-solid fa-graduation-cap text-danger me-2"></i>Cursos Abarcados en la Ruta</h3>
+    <span class="badge bg-light text-dark border px-3 py-1 fw-semibold">5 Cursos Mapeados</span>
+  </div>
+  
+  <div class="row g-3">
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-shield-halved fa-3x text-info my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-info text-dark mb-2">Netacad</span>
+            <h6 class="fw-bold text-dark">Introduction to Cybersecurity</h6>
+            <p class="small text-muted mb-0">Principios fundamentales de ciberseguridad, privacidad de datos y protección institucional.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>15 hrs</small>
+            <button class="btn btn-sm btn-outline-danger fw-semibold" onclick="verEnAprendizaje('Introduction to Cybersecurity')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-network-wired fa-3x text-warning my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-info text-dark mb-2">Netacad</span>
+            <h6 class="fw-bold text-dark">Networking Basics</h6>
+            <p class="small text-muted mb-0">Arquitectura de redes, protocolos TCP/IP y configuración segura de routers y switches.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>70 hrs</small>
+            <button class="btn btn-sm btn-outline-danger fw-semibold" onclick="verEnAprendizaje('Networking Basics')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-user-secret fa-3x text-danger my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-dark text-white mb-2">IBM Skills</span>
+            <h6 class="fw-bold text-dark">Ethical Hacker & Defense</h6>
+            <p class="small text-muted mb-0">Técnicas de pruebas de penetración, análisis de vulnerabilidades y hardening de sistemas.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>40 hrs</small>
+            <button class="btn btn-sm btn-outline-danger fw-semibold" onclick="verEnAprendizaje('Ethical Hacker & Defense')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-server fa-3x text-primary my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-warning text-dark mb-2">AWS Academy</span>
+            <h6 class="fw-bold text-dark">CyberOps Associate</h6>
+            <p class="small text-muted mb-0">Monitoreo defensivo, respuesta a incidentes en la nube y análisis forense digital.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>60 hrs</small>
+            <button class="btn btn-sm btn-outline-danger fw-semibold" onclick="verEnAprendizaje('CyberOps Associate')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-cloud-lock fa-3x text-info my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-danger text-white mb-2">Google Skills</span>
+            <h6 class="fw-bold text-dark">Cloud Security Fundamentals</h6>
+            <p class="small text-muted mb-0">Gestión de identidad, accesos y cifrado de datos en entornos de nube pública.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>20 hrs</small>
+            <button class="btn btn-sm btn-outline-danger fw-semibold" onclick="verEnAprendizaje('Cloud Security Fundamentals')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="areasDeTrabajo" class="card border-0 shadow-sm p-4 bg-white rounded-3 mb-4">
+  <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-layer-group text-danger me-2"></i>Áreas de Trabajo</h4>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="p-3 bg-light rounded border h-100">
+        <h6 class="fw-bold text-dark mb-1"><i class="fa-solid fa-shield-cat text-primary me-2"></i>Seguridad Defensiva (Blue Team)</h6>
+        <p class="small text-muted m-0">Supervisión en tiempo real, detección de intrusiones y mitigación de amenazas en el Centro de Operaciones de Seguridad (SOC).</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-3 bg-light rounded border h-100">
+        <h6 class="fw-bold text-dark mb-1"><i class="fa-solid fa-user-ninja text-danger me-2"></i>Auditoría y Pentesting (Red Team)</h6>
+        <p class="small text-muted m-0">Evaluación de debilidades de seguridad en redes, servidores y aplicaciones mediante pruebas éticas de penetración.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-3 bg-light rounded border h-100">
+        <h6 class="fw-bold text-dark mb-1"><i class="fa-solid fa-cloud-lock text-success me-2"></i>Seguridad en la Nube</h6>
+        <p class="small text-muted m-0">Implementación de políticas de acceso, encriptación y protección de cargas de trabajo hospedadas en AWS y Google Cloud.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="oportunidadesLaborales" class="card border-0 shadow-sm p-4 bg-white rounded-3 mb-4">
+  <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-briefcase text-danger me-2"></i>Oportunidades Laborales</h4>
+  <div class="row g-3 align-items-center">
+    <div class="col-md-8">
+      <p class="text-muted small mb-3">
+        Los egresados y capacitados en la ruta LCTI del CRUSAM cuentan con el perfil requerido para desempeñarse en sectores bancarios, gubernamentales y tecnológicos en roles como:
+      </p>
+      <ul class="list-unstyled row g-2 small fw-semibold text-dark">
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Analista CiberSOC Nivel 1 y 2</div>
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Auditor de Infraestructura Tecnológica</div>
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Especialista en Seguridad de Redes</div>
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Consultor Jr. de Ciberseguridad</div>
+      </ul>
+    </div>
+    <div class="col-md-4 text-center">
+      <div class="p-3 bg-light rounded border">
+        <i class="fa-solid fa-chart-line fa-3x text-danger mb-2"></i>
+        <h6 class="fw-bold text-dark">Sector de Alta Empleabilidad</h6>
+        <p class="small text-muted m-0">Demanda laboral constante a nivel nacional e internacional.</p>
+      </div>
+    </div>
+  </div>
+</div>

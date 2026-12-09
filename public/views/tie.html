@@ -1,0 +1,167 @@
+<button class="btn btn-outline-secondary btn-sm mb-3 fw-semibold" onclick="cargarVista('inicio')">
+  <i class="fa-solid fa-arrow-left me-1"></i> Volver a Inicio
+</button>
+
+<div class="card border-0 shadow-sm p-4 p-md-5 mb-4 bg-white rounded-3">
+  <div class="row align-items-center">
+    <div class="col-lg-7">
+      <span class="badge bg-primary text-white px-3 py-1 rounded-pill fw-bold mb-3">TIE - CRUSAM</span>
+      <h1 class="fw-bold display-5 text-dark mb-3">Informática Educativa</h1>
+      <p class="text-secondary lead fs-6 mb-4">
+        Transforma el proceso educativo mediante la innovación tecnológica, el diseño de entornos virtuales interactivos y la integración pedagógica de la programación y la robótica.
+      </p>
+    </div>
+    <div class="col-lg-5 text-center">
+      <div class="p-4 bg-dark text-white rounded-4 shadow-sm">
+        <i class="fa-solid fa-chalkboard-user fa-5x text-primary mb-3"></i>
+        <h5 class="fw-bold">Ruta de Innovación Pedagógica</h5>
+        <p class="small text-muted m-0">Sincronizado con Google for Education, Netacad e IBM Skills.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="d-flex flex-wrap gap-4 mt-4 pt-3 border-top text-muted small fw-bold">
+    <a href="javascript:void(0)" onclick="hacerScrollA('areasTrabajoTIE')" class="text-decoration-none text-dark"><i class="fa-solid fa-layer-group me-1 text-primary"></i> Áreas de Trabajo</a>
+    <a href="javascript:void(0)" onclick="hacerScrollA('oportunidadesTIE')" class="text-decoration-none text-dark"><i class="fa-solid fa-briefcase me-1 text-primary"></i> Oportunidades Laborales</a>
+  </div>
+</div>
+
+<div class="mb-5">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="fw-bold text-dark m-0"><i class="fa-solid fa-graduation-cap text-primary me-2"></i>Cursos Abarcados en la Ruta</h3>
+    <span class="badge bg-light text-dark border px-3 py-1 fw-semibold">5 Cursos Mapeados</span>
+  </div>
+  
+  <div class="row g-3">
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-laptop-file fa-3x text-danger my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-danger text-white mb-2">Google Skills</span>
+            <h6 class="fw-bold text-dark">Google Educator Level 1</h6>
+            <p class="small text-muted mb-0">Uso pedagógico de herramientas de Google Workspace en el aula interactiva.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>15 hrs</small>
+            <button class="btn btn-sm btn-outline-primary fw-semibold" onclick="verEnAprendizaje('Google Educator Level 1')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-code fa-3x text-info my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-info text-dark mb-2">Netacad</span>
+            <h6 class="fw-bold text-dark">Python Essentials 1</h6>
+            <p class="small text-muted mb-0">Lógica de programación funcional aplicada al desarrollo de recursos didácticos.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>30 hrs</small>
+            <button class="btn btn-sm btn-outline-primary fw-semibold" onclick="verEnAprendizaje('Python Essentials 1')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-chalkboard fa-3x text-warning my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-dark text-white mb-2">IBM Skills</span>
+            <h6 class="fw-bold text-dark">IBM Digital Teacher</h6>
+            <p class="small text-muted mb-0">Metodologías de enseñanza híbrida y evaluación mediante plataformas LMS.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>25 hrs</small>
+            <button class="btn btn-sm btn-outline-primary fw-semibold" onclick="verEnAprendizaje('IBM Digital Teacher')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-cloud-sun fa-3x text-warning my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-warning text-dark mb-2">AWS Academy</span>
+            <h6 class="fw-bold text-dark">AWS Cloud for Education</h6>
+            <p class="small text-muted mb-0">Implementación de laboratorios e infraestructura educativa en la nube.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>20 hrs</small>
+            <button class="btn btn-sm btn-outline-primary fw-semibold" onclick="verEnAprendizaje('AWS Cloud for Education')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md">
+      <div class="card h-100 border-0 shadow-sm rounded-3 overflow-hidden bg-white">
+        <div class="bg-dark p-3 text-white text-center"><i class="fa-solid fa-lightbulb fa-3x text-danger my-2"></i></div>
+        <div class="card-body d-flex flex-column justify-content-between p-3">
+          <div>
+            <span class="badge bg-danger text-white mb-2">Google Skills</span>
+            <h6 class="fw-bold text-dark">Design Thinking for Educators</h6>
+            <p class="small text-muted mb-0">Metodologías ágiles y resolución creativa de problemas en entornos de aprendizaje.</p>
+          </div>
+          <div class="border-top pt-2 mt-3 d-flex align-items-center justify-content-between">
+            <small class="text-muted"><i class="fa-regular fa-clock me-1"></i>10 hrs</small>
+            <button class="btn btn-sm btn-outline-primary fw-semibold" onclick="verEnAprendizaje('Design Thinking for Educators')">Ver en Aprendizaje</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="areasTrabajoTIE" class="card border-0 shadow-sm p-4 bg-white rounded-3 mb-4">
+  <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-layer-group text-primary me-2"></i>Áreas de Trabajo</h4>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="p-3 bg-light rounded border h-100">
+        <h6 class="fw-bold text-dark mb-1"><i class="fa-solid fa-pen-ruler text-primary me-2"></i>Diseño Tecno-Instruccional</h6>
+        <p class="small text-muted m-0">Creación de contenidos digitales, m-learning y estructuras curriculares para entornos virtuales.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-3 bg-light rounded border h-100">
+        <h6 class="fw-bold text-dark mb-1"><i class="fa-solid fa-head-side-virus text-success me-2"></i>Robótica y EdTech</h6>
+        <p class="small text-muted m-0">Integración de robótica educativa, desarrollo de pensamiento computacional y STEM en aulas de innovación.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="p-3 bg-light rounded border h-100">
+        <h6 class="fw-bold text-dark mb-1"><i class="fa-solid fa-gears text-warning me-2"></i>Administración de LMS</h6>
+        <p class="small text-muted m-0">Gestión de plataformas Moodle, Google Classroom y Canvas en instituciones públicas y privadas.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="oportunidadesTIE" class="card border-0 shadow-sm p-4 bg-white rounded-3 mb-4">
+  <h4 class="fw-bold text-dark mb-3"><i class="fa-solid fa-briefcase text-primary me-2"></i>Oportunidades Laborales</h4>
+  <div class="row g-3 align-items-center">
+    <div class="col-md-8">
+      <p class="text-muted small mb-3">Los egresados de TIE lideran la transformación digital en escuelas, universidades y centros corporativos:</p>
+      <ul class="list-unstyled row g-2 small fw-semibold text-dark">
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Coordinador de Innovación Educativa</div>
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Diseñador Instruccional e-Learning</div>
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Consultor en Herramientas EdTech</div>
+        <div class="col-6"><i class="fa-solid fa-check text-success me-2"></i>Docente Especialista en Informática</div>
+      </ul>
+    </div>
+    <div class="col-md-4 text-center">
+      <div class="p-3 bg-light rounded border">
+        <i class="fa-solid fa-award fa-3x text-primary mb-2"></i>
+        <h6 class="fw-bold text-dark">Pilar Pedagógico CRUSAM</h6>
+        <p class="small text-muted m-0">Pioneros en metodología de educación virtual regional.</p>
+      </div>
+    </div>
+  </div>
+</div>

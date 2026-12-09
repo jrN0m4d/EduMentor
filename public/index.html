@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduMentor - CRUSAM</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Estilos Personalizados -->
+  <link href="/css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ==================== PANTALLA DE LOGIN ==================== -->
+  <div id="pantallaLogin" class="container login-container">
+    <div class="col-lg-10">
+      <div class="card login-card">
+        <div class="row g-0">
+          
+          <!-- Banner Izquierdo Institucional -->
+          <div class="col-md-6 login-bg d-none d-md-flex">
+            <div class="mb-4">
+              <i class="fa-solid fa-graduation-cap fa-3x text-warning mb-2"></i>
+              <h2 class="fw-bold">EduMentor</h2>
+              <span class="badge bg-warning text-dark px-3 py-2 fw-bold">CRUSAM - UP</span>
+            </div>
+            <p class="lead fs-6">Plataforma virtual de gestión de asignaciones y capacitación complementaria orientada al plan de estudios oficial del CRUSAM.</p>
+            <div class="mt-4 pt-3 border-top border-light opacity-75">
+              <small><i class="fa-solid fa-shield-halved me-1"></i> Acceso restringido para la comunidad universitaria de San Miguelito.</small>
+            </div>
+          </div>
+
+          <!-- Formulario Derecha -->
+          <div class="col-md-6 p-4 p-md-5 bg-white">
+            <h4 class="fw-bold mb-1 text-dark">Inicia sesión en tu cuenta</h4>
+            <p class="text-muted small mb-4">Ingresa con tu correo institucional facilitado por la UP</p>
+
+            <div id="alertLogin" class="alert alert-danger d-none small"></div>
+
+            <form id="formLogin" onsubmit="iniciarSesion(event)">
+              <div class="mb-3">
+                <label class="form-label small fw-semibold">Correo electrónico institucional</label>
+                <div class="input-group">
+                  <span class="input-group-text bg-light"><i class="fa-regular fa-envelope text-muted"></i></span>
+                  <input type="email" id="loginEmail" class="form-control" placeholder="nombre.apellido@up.ac.pa" value="estudiante.up@up.ac.pa" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small fw-semibold">Contraseña</label>
+                <div class="input-group">
+                  <span class="input-group-text bg-light"><i class="fa-solid fa-lock text-muted"></i></span>
+                  <input type="password" id="loginPassword" class="form-control" value="123456" required>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold mb-3">
+                <i class="fa-solid fa-right-to-bracket me-1"></i> Inicio de Sesión
+              </button>
+            </form>
+
+            <div class="text-center my-3 position-relative">
+              <hr>
+              <span class="position-absolute top-50 start-50 translate-middle bg-white px-2 small text-muted">o continúa con</span>
+            </div>
+
+            <!-- Botón Login con Google -->
+            <button onclick="loginConGoogle()" class="btn btn-outline-secondary w-100 py-2 fw-semibold small mb-3">
+              <i class="fa-brands fa-google text-danger me-2"></i> Iniciar sesión con Google
+            </button>
+
+            <!-- Cuentas Rápidas de Prueba -->
+            <div class="bg-light p-2 rounded small text-muted text-center mt-3">
+              <strong>Credenciales de Prueba:</strong><br>
+              Estudiante: <code>estudiante.up@up.ac.pa</code> (Pass: 123456)<br>
+              Profesor: <code>profesor.up@up.ac.pa</code> (Pass: 123456)<br>
+              Admin: <code>admin.up@up.ac.pa</code> (Pass: 123456)
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DASHBOARD PRINCIPAL ==================== -->
+  <div id="pantallaDashboard" class="d-none">
+
+    <!-- Navbar / Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 shadow-sm position-relative" style="z-index: 1050;">
+      <!-- Logo con redirección dinámica según el rol del usuario activo -->
+      <a class="navbar-brand fw-bold text-decoration-none" href="javascript:void(0);" onclick="irAlInicioSegunRol()" title="Ir al Inicio" style="cursor: pointer;">
+        <i class="fa-solid fa-graduation-cap me-2 text-warning"></i>EduMentor <span class="badge bg-primary text-wrap text-start" style="font-size:0.65rem;">CRUSAM</span>
+      </a>
+
+      <div class="ms-auto d-flex align-items-center">
+        <!-- Botón Trigger del Menú Lateral -->
+        <button onclick="togglePanelUsuario()" class="btn btn-secondary bg-opacity-25 text-light d-flex align-items-center gap-2 px-3 py-1.5 rounded-pill border-0" style="cursor: pointer;">
+          <i class="fa-solid fa-user-circle fs-5 text-warning"></i>
+          <span class="small fw-semibold" id="userNombre">Usuario</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Overlay / Fondo Oscuro -->
+    <div id="backdropOscuro" onclick="cerrarPanelUsuario()" class="position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 d-none" style="z-index: 1055; backdrop-filter: blur(2px); transition: all 0.3s ease;"></div>
+
+    <!-- Panel Lateral Deslizable Derecho -->
+    <div id="panelUsuarioLateral" class="position-fixed top-0 end-0 h-100 bg-white shadow-lg p-4 d-none d-flex flex-column" style="width: 380px; z-index: 1060; transform: translateX(100%); transition: transform 0.3s ease-in-out; overflow-y: auto;">
+      <div class="d-flex justify-content-between align-items-center pb-3 border-bottom mb-4">
+        <div class="d-flex align-items-center gap-3">
+          <div class="bg-secondary bg-opacity-25 p-3 rounded-circle text-warning">
+            <i class="fa-solid fa-user-circle fs-3"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold text-dark m-0" id="drawerNombre">Nombre Usuario</h6>
+            <small class="text-muted" id="drawerEmail">correo@up.ac.pa</small>
+            <span class="badge bg-info text-dark mt-1 text-capitalize d-block text-start" style="font-size: 0.65rem; width: fit-content;" id="drawerRol">Estudiante</span>
+          </div>
+        </div>
+        <button type="button" class="btn-close" onclick="cerrarPanelUsuario()" aria-label="Close"></button>
+      </div>
+
+      <!-- Menú lateral inyectado dinámicamente según el rol -->
+      <div class="list-group list-group-flush flex-grow-1" id="menuLateralDinamico">
+        <!-- Se inyecta mediante JS -->
+      </div>
+
+      <div class="pt-3 border-top mt-auto">
+        <button class="btn btn-outline-danger w-100 py-2 fw-semibold d-flex align-items-center justify-content-center gap-2" onclick="cerrarSesion()">
+          <i class="fa-solid fa-power-off"></i> Cerrar Sesión
+        </button>
+      </div>
+    </div>
+
+    <!-- CONTENEDOR DINÁMICO DONDE SE INYECTARÁN LAS VISTAS DE FORMA MODULAR -->
+    <main class="container my-4" id="contenedorModuloDinamico">
+      <!-- Las vistas HTML se cargan aquí vía JS -->
+    </main>
+
+  </div>
+
+  <!-- Modales Globales -->
+  <!-- (Se mantienen intactos tus modales globales existentes) -->
+  <div class="modal fade" id="modalCurso" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title fw-bold" id="modalCursoTitulo">Detalles del Curso</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <span class="badge fs-6" id="modalCursoProveedor"></span>
+            <small class="text-muted fw-semibold"><i class="fa-regular fa-clock me-1"></i><span id="modalCursoHoras"></span> hrs estimadas</small>
+          </div>
+          <p class="text-secondary lead fs-6 mb-4" id="modalCursoDesc"></p>
+        </div>
+        <div class="modal-footer bg-light justify-content-between">
+          <a id="btnIrCursoExterno" href="#" target="_blank" class="btn btn-outline-primary btn-sm fw-bold">
+            <i class="bi bi-box-arrow-up-right me-1"></i> Ir al Curso
+          </a>
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Confirmación -->
+  <div class="modal fade" id="modalConfirmacionGenerico" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header bg-warning text-dark py-2">
+          <h6 class="modal-title fw-bold"><i class="bi bi-exclamation-triangle-fill me-2"></i>Confirmación</h6>
+          <button type="button" class="btn-close btn-close-sm" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center p-4">
+          <p id="textoConfirmacionMensaje" class="mb-0 text-dark fw-semibold small">¿Está seguro de realizar esta acción?</p>
+        </div>
+        <div class="modal-footer bg-light justify-content-center py-2">
+          <button type="button" class="btn btn-sm btn-secondary px-3" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" id="btnConfirmarAccionModal" class="btn btn-sm btn-warning fw-bold text-dark px-3">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts JS de Bootstrap y Módulos -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/profesor.js"></script>
+  <script src="/js/estudiante.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
